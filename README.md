@@ -94,3 +94,20 @@ for row in rows:
 ## License
 
 Repository software/schema: GPL-3.0. Imported GeoNames data retains its separate CC BY 4.0 attribution requirements.
+
+## Python lookup interface
+
+The generated SQLite database is also available through a small read-only Python package. From this repository:
+
+```bash
+pip install .
+python - <<'PY'
+from locations_db import LocationDatabase
+
+with LocationDatabase("data/locations.sqlite3") as locations:
+    for place in locations.search("Malakoff", country_code="US", state="TX"):
+        print(place["display_name"], place["latitude"], place["longitude"])
+PY
+```
+
+The `LocationDatabase` interface exposes `search()`, `get(geoname_id)`, and `resolve(query)`. It reads the generated SQLite snapshot in read-only mode; it does not download or build data at runtime. Services should import a snapshot into their own database and expose it through their API rather than having browser clients read this file directly.
