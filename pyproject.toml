@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "geonames-locations-db"
+version = "0.1.0"
+description = "Read-only Python interface to the GeoNames locations SQLite database"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "GPL-3.0-only" }
+authors = [{ name = "jmcausey" }]
+dependencies = []
+
+[tool.setuptools]
+packages = ["locations_db"]
