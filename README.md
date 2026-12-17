@@ -1,7 +1,7 @@
-# Locations database
+# Locations 
 <img width="1024" height="1024" alt="Gemini_Generated_Image_a121241b2433c7b5" src="https://github.com/user-attachments/assets/40412754-8499-47e6-8503-92d11d4ad281" />
 
-A normalized worldwide geographic reference database for **continent → country → state/province → county/district → city/locality** lookups, coordinates, population, elevation, and time zones.
+A normalized worldwide geographic reference database generator for **continent → country → state/province → county/district → city/locality** lookups, coordinates, population, elevation, and time zones.
 
 This repository contains a reproducible schema and import tool. The generated database is built locally from the daily GeoNames extracts and is not committed.
 
